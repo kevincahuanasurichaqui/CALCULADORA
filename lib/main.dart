@@ -183,7 +183,13 @@ class _MyHomePageState extends State<MyHomePage> {
                 ),
                 BtnDark(simbolo: ".", onClick: (String simbolo) {}),
 
-                BtnSame(igual: "=", onClick: (String simbolo) {}),
+                BtnDark(
+                  simbolo: "=",
+                  onClick: (String simbolo) {
+                    setAux2();
+                    calcular();
+                  },
+                ),
               ],
             ),
           ],
